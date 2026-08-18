@@ -1,5 +1,7 @@
 # Harness Insights
 
+[中文文档](./README.zh-CN.md)
+
 A bundled Cordis plugin for DeepSeek Harness. It adds a local-first **Usage insights** settings page without modifying upstream Harness source.
 
 Published package: `@anarkhgatsby/deepseek-harness-insights`.
