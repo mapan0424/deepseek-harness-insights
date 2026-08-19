@@ -4,6 +4,12 @@
 
 Harness Insights 是一个面向 DeepSeek Harness 的非官方 Cordis 插件，为 Web UI 增加本地优先的「用量洞察」设置页面，不修改 Harness 上游源码。
 
+## 界面预览
+
+插件会在 Harness 的设置中增加「用量洞察」页面，展示 Token 活动、模型调用、活跃会话、缓存命中率、活动统计和常用工具等信息。
+
+![Harness Insights 用量洞察页面](./assets/screenshots/usage-insights-zh.png)
+
 ## 安装
 
 插件遵循 Harness 官方 bundle manifest，可以直接安装到 profile：

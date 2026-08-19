@@ -6,6 +6,14 @@ A bundled Cordis plugin for DeepSeek Harness. It adds a local-first **Usage insi
 
 Published package: `@anarkhgatsby/deepseek-harness-insights`.
 
+## Preview
+
+The plugin adds a **Usage insights** page under Harness settings, with token
+activity, model usage, active sessions, cache hit rate, activity breakdown, and
+the most frequently used tools.
+
+![Harness Insights usage dashboard](./assets/screenshots/usage-insights-en.png)
+
 ## Install as a Harness bundle
 
 The package follows the official Harness bundle manifest and can be installed

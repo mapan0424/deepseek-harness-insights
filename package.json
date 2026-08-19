@@ -35,6 +35,7 @@
     "lib/index.js",
     "lib/client.js",
     "cordis.patch.yml",
+    "assets/screenshots",
     "README.md",
     "README.zh-CN.md",
     "LICENSE"
