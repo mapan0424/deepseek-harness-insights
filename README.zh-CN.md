@@ -57,10 +57,10 @@ dsh plugin --profile demo add ./packages/harness-insights
 
 ## 兼容性
 
-- Harness projection/client API：`0.1.0-rc.7`
+- Harness projection/client API：`0.1.1-rc.2`
 - 运行平台：Web UI
 - 插件类型：npm bundle
-- 当前版本：`0.1.2`
+- 当前版本：`0.1.3`
 
 Harness 目前仍处于 developer preview 阶段，未来版本可能存在兼容性变化。
 
